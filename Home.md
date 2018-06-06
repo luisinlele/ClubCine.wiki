@@ -5,3 +5,5 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 --Que se vea al lado del nombre de la persona que inicia sesión, su foto de perfil.
 
 --Asientos de la Sala 6
+
+--Añadir un método de cancelar reservas pero al hacerlo correctamente usar "CargarReservasPorUser()"
