@@ -13,3 +13,5 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 --Añadir un método de cancelar reservas pero para hacerlo correctamente usar "CargarReservasPorUser()"
 
 --Añadir confimación de si se está seguro de que se quiere cerrar sesión al cerrar "MainWindow"
+
+--Cuando se clica para añadir trailer y no se añade nada, la imagen sigue desapareciendo.
