@@ -2,7 +2,7 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
 --Al hacer el pedido del alquiler, ojo a lo escrito en la libretita.
 
---Que se actualicen las reservas (y también los alquileres) al hacerlas con "CargarReservasPorUser()".
+--Que se actualicen las reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
 
 --Que se mire que no se cree una cuenta con un email que ya exista en la database y si se hace, que te suelte error.
 
