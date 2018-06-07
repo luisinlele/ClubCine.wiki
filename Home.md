@@ -9,3 +9,5 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 --Asientos de la Sala 6
 
 --Añadir un método de cancelar reservas pero para hacerlo correctamente usar "CargarReservasPorUser()"
+
+--Añadir confimación de si se está seguro de que se quiere cerrar sesión al cerrar "MainWindow"
