@@ -6,12 +6,14 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
 --Asientos de la Sala 6.
 
---Que se mire que no se cree una cuenta con un email que ya exista en la database y si se hace, que te suelte error.
+--Excepciones 'Exception e Console.WriteLine("Error: " +e);'
 
-✔✔Que se vea al lado del nombre de la persona que inicia sesión, su foto de perfil.
+--Que se mire que no se cree una cuenta con un email que ya exista en la database y si se hace, que te suelte error.
 
 --Añadir un método de cancelar reservas pero para hacerlo correctamente usar "CargarReservasPorUser()"
 
 --Añadir confimación de si se está seguro de que se quiere cerrar sesión al cerrar "MainWindow"
 
 --Cuando se clica para añadir trailer en "Pelicula" y no se añade nada, la imagen preview sigue desapareciendo.
+
+✔✔Que se vea al lado del nombre de la persona que inicia sesión, su foto de perfil.
