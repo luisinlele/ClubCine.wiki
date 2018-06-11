@@ -4,6 +4,8 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
 --Que se actualicen las reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
 
+--Poder actualizar los datos del usuario que tiene sesión iniciada.
+
 --Asientos de la Sala 6.
 
 --Excepciones 'Exception e Console.WriteLine("Error: " +e);'
