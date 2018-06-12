@@ -1,6 +1,6 @@
 Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
---Al hacer el pedido del alquiler, ojo a lo escrito en la libretita.
+✔✔Al hacer el pedido del alquiler, ojo a lo escrito en la libretita.
 
 --Que se actualicen las reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
 
