@@ -12,7 +12,6 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
 --Cuando se clica para añadir trailer en "Pelicula" y no se añade nada, la imagen preview sigue desapareciendo.
 
---Check que todas las ventanas estén 'ResizeMode="NoResize"'
 
 ✔✔Al hacer el pedido del alquiler, ojo a lo escrito en la libretita.
 
@@ -21,3 +20,5 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 ✔✔Que se mire que no se cree una cuenta con un email que ya exista en la database y si se hace, que te suelte error.
 
 ✔✔Que se vea al lado del nombre de la persona que inicia sesión, su foto de perfil.
+
+✔✔Check que todas las ventanas estén 'ResizeMode="NoResize"'
