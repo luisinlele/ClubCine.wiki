@@ -1,16 +1,10 @@
 Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
-✔✔Al hacer el pedido del alquiler, ojo a lo escrito en la libretita.
-
 --Que se actualicen las reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
 
 --Poder actualizar los datos del usuario que tiene sesión iniciada.
 
-✔✔Asientos de la Sala 6.
-
 --Excepciones 'Exception e Console.WriteLine("Error: " +e);'
-
-✔✔Que se mire que no se cree una cuenta con un email que ya exista en la database y si se hace, que te suelte error.
 
 --Añadir un método de cancelar reservas pero para hacerlo correctamente usar "CargarReservasPorUser()"
 
@@ -19,5 +13,11 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 --Cuando se clica para añadir trailer en "Pelicula" y no se añade nada, la imagen preview sigue desapareciendo.
 
 --Check que todas las ventanas estén 'ResizeMode="NoResize"'
+
+✔✔Al hacer el pedido del alquiler, ojo a lo escrito en la libretita.
+
+✔✔Asientos de la Sala 6.
+
+✔✔Que se mire que no se cree una cuenta con un email que ya exista en la database y si se hace, que te suelte error.
 
 ✔✔Que se vea al lado del nombre de la persona que inicia sesión, su foto de perfil.
