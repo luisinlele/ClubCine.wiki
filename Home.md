@@ -1,6 +1,6 @@
 Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
---Añadir un método de cancelar reservas pero para hacerlo correctamente usar "CargarReservasPorUser()".
+--Añadir un método de cancelar alquileres los cuales queden más de 24 horas pero para hacerlo correctamente usar "CargarAlquileresPorUser()".
 
 
 
