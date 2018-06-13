@@ -1,7 +1,5 @@
 Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
---Que se actualicen los datagrids reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
-
 --Añadir un método de cancelar reservas pero para hacerlo correctamente usar "CargarReservasPorUser()".
 
 --Excepciones 'Exception e Console.WriteLine("Error: " +e);'.
@@ -22,3 +20,5 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 ✔✔Añadir confimación de si se está seguro de que se quiere cerrar sesión al cerrar "MainWindow".
 
 ✔✔Poder actualizar los datos del usuario que tiene sesión iniciada.
+
+✔✔Que se actualicen los datagrids reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
