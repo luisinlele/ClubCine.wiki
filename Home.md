@@ -4,11 +4,9 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
 --Poder actualizar los datos del usuario que tiene sesión iniciada.
 
---Excepciones 'Exception e Console.WriteLine("Error: " +e);'
+--Excepciones 'Exception e Console.WriteLine("Error: " +e);'.
 
---Añadir un método de cancelar reservas pero para hacerlo correctamente usar "CargarReservasPorUser()"
-
---Añadir confimación de si se está seguro de que se quiere cerrar sesión al cerrar "MainWindow"
+--Añadir un método de cancelar reservas pero para hacerlo correctamente usar "CargarReservasPorUser()".
 
 --Cuando se clica para añadir trailer en "Pelicula" y no se añade nada, la imagen preview sigue desapareciendo.
 
@@ -22,3 +20,5 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 ✔✔Que se vea al lado del nombre de la persona que inicia sesión, su foto de perfil.
 
 ✔✔Check que todas las ventanas estén 'ResizeMode="NoResize"'
+
+✔✔Añadir confimación de si se está seguro de que se quiere cerrar sesión al cerrar "MainWindow".
