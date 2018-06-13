@@ -1,6 +1,6 @@
 Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
---Que se actualicen las reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
+--Que se actualicen los datagrids reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
 
 --Excepciones 'Exception e Console.WriteLine("Error: " +e);'.
 
