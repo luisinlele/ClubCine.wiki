@@ -4,7 +4,7 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
 --Excepciones 'Exception e Console.WriteLine("Error: " +e);'.
 
---Cuando se clica para añadir trailer en "Pelicula" y no se añade nada, la imagen preview sigue desapareciendo.
+
 
 
 ✔✔Al hacer el pedido del alquiler, ojo a lo escrito en la libretita.
@@ -22,3 +22,5 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 ✔✔Poder actualizar los datos del usuario que tiene sesión iniciada.
 
 ✔✔Que se actualicen los datagrids reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
+
+✔✔Cuando se clica para añadir trailer en "Pelicula" y no se añade nada, la imagen preview sigue desapareciendo.
