@@ -2,9 +2,9 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
 --Que se actualicen los datagrids reservas (y también los alquileres) al hacerlas. Con "CargarReservasPorUser()".
 
---Excepciones 'Exception e Console.WriteLine("Error: " +e);'.
-
 --Añadir un método de cancelar reservas pero para hacerlo correctamente usar "CargarReservasPorUser()".
+
+--Excepciones 'Exception e Console.WriteLine("Error: " +e);'.
 
 --Cuando se clica para añadir trailer en "Pelicula" y no se añade nada, la imagen preview sigue desapareciendo.
 
