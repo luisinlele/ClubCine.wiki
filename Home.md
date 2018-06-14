@@ -1,7 +1,7 @@
 Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 
---Añadir un método de devolver alquileres pero para hacerlo correctamente usar "CargarAlquileresPorUser()".
 
+--Que los alquileres no tengan hora.
 
 
 
@@ -26,3 +26,5 @@ Welcome to the ClubCine wiki! Esto solo son apuntes de cosas que hacer xd
 ✔✔Cuando se clica para añadir trailer en "Pelicula" y no se añade nada, la imagen preview sigue desapareciendo.
 
 ✔✔Excepciones 'Exception e Console.WriteLine("Error: " +e);'.
+
+✔✔Añadir un método de devolver alquileres pero para hacerlo correctamente usar "CargarAlquileresPorUser()".
